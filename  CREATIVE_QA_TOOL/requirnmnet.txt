@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+playwright
+opencv-python
+numpy
+pillow
+reportlab
+python-multipart
+jinja2
